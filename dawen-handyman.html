@@ -1,0 +1,1902 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دوّن الصنايعية</title>
+<meta name="description" content="اطلب صنايعي في منطقتك، والفني هو اللي بيحدد سعره. من دوّن.">
+<meta name="theme-color" content="#1A1A1E">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4gPHJlY3QgeD0iMzAiIHk9IjMwIiB3aWR0aD0iNDUyIiBoZWlnaHQ9IjQ1MiIgcng9IjExMiIgZmlsbD0iI0UyNjAxQSIvPiA8cGF0aCBkPSJNMTk4IDE2OGE2MiA2MiAwIDEgMCAxMTYgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjM4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHRyYW5zZm9ybT0icm90YXRlKDE4MCAyNTYgMjQwKSIvPiA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIzMzAiIHI9IjI2IiBmaWxsPSIjZmZmIi8+IDwvc3ZnPg==">
+<link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22%D8%AF%D9%88%D9%91%D9%86%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D9%8A%D8%B9%D9%8A%D8%A9%22%2C%22short_name%22%3A%22%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D9%8A%D8%B9%D9%8A%D8%A9%22%2C%22lang%22%3A%22ar%22%2C%22dir%22%3A%22rtl%22%2C%22start_url%22%3A%22.%2F%22%2C%22scope%22%3A%22.%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23FBF8F4%22%2C%22theme_color%22%3A%22%231A1A1E%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4gPHJlY3QgeD0iMzAiIHk9IjMwIiB3aWR0aD0iNDUyIiBoZWlnaHQ9IjQ1MiIgcng9IjExMiIgZmlsbD0iI0UyNjAxQSIvPiA8cGF0aCBkPSJNMTk4IDE2OGE2MiA2MiAwIDEgMCAxMTYgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjM4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHRyYW5zZm9ybT0icm90YXRlKDE4MCAyNTYgMjQwKSIvPiA8Y2lyY2xlIGN4PSIyNTYiIGN5PSIzMzAiIHI9IjI2IiBmaWxsPSIjZmZmIi8%2BIDwvc3ZnPg%3D%3D%22%2C%22sizes%22%3A%22any%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%22%7D%5D%7D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1A1A1E;
+  --ink-soft:#3A3A40;
+  --orange:#E2601A;
+  --orange-soft:#FDEFE6;
+  --paper:#FBF8F4;
+  --card:#FFFFFF;
+  --line:#EAE3D8;
+  --muted:#75716A;
+  --green:#1F7A4D;
+  --green-soft:#E8F4EC;
+  --red:#B3261E;
+  --red-soft:#FBEAE8;
+  --amber:#A34A12;
+  --amber-soft:#FDF0E3;
+  --blue:#1F5A8A;
+  --blue-soft:#E8F0F7;
+  --r:18px;
+  --shadow:0 1px 2px rgba(26,26,30,.05), 0 6px 18px rgba(26,26,30,.04);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Cairo",-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+  font-size:15px;
+  line-height:1.6;
+  direction:rtl;
+  min-height:100vh;
+}
+h1,h2,h3,h4{margin:0;font-weight:700;line-height:1.35}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;font-size:inherit;cursor:pointer}
+svg{width:20px;height:20px;display:block}
+
+/* ---------- الترويسة ---------- */
+.topbar{
+  position:sticky;top:0;z-index:20;
+  display:flex;align-items:center;gap:10px;
+  padding:12px 16px;
+  background:rgba(251,248,244,.94);
+  backdrop-filter:saturate(1.2) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.brand{display:flex;align-items:center;gap:8px}
+.mark{
+  width:26px;height:26px;border-radius:8px;
+  background:var(--orange);
+  display:inline-flex;align-items:center;justify-content:center;
+  position:relative;flex:none;
+}
+.mark .dot{width:7px;height:7px;border-radius:50%;background:#fff;display:block;margin-top:2px}
+.wm{font-weight:800;font-size:19px;letter-spacing:-.2px}
+.ttl{font-size:15px;font-weight:600;color:var(--ink-soft);margin-inline-start:auto}
+.backbtn{
+  margin-inline-start:auto;width:34px;height:34px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;
+  display:inline-flex;align-items:center;justify-content:center;color:var(--ink);
+}
+.backbtn svg{width:18px;height:18px}
+
+/* ---------- الصفحة ---------- */
+.page{padding:16px 16px 104px;max-width:560px;margin:0 auto}
+.stack{display:flex;flex-direction:column;gap:12px}
+.secttl{font-size:14px;color:var(--muted);font-weight:600;margin:18px 4px 8px}
+.center{text-align:center}
+.pad{padding:18px 0}
+.muted{color:var(--muted)}
+.hint{color:var(--muted);font-size:12.5px;margin-top:6px}
+.row{display:flex;align-items:center;gap:8px}
+.row.between{justify-content:space-between}
+.row.gap{flex-wrap:wrap;gap:8px;margin-top:10px}
+.list .line{padding:9px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.list .line:last-child{border-bottom:0}
+
+/* ---------- الكروت ---------- */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:15px;box-shadow:var(--shadow);margin-bottom:12px;
+}
+.card.tap{display:block;transition:transform .12s ease}
+.card.tap:active{transform:scale(.995)}
+.cardtitle{font-size:16px}
+.meta{color:var(--muted);font-size:13px;margin-top:4px}
+.meta.dim{opacity:.8;font-size:12.5px}
+.body{font-size:14.5px;margin-top:10px;white-space:pre-wrap}
+.body.sm{font-size:13.5px}
+.note{background:var(--paper);border-radius:12px;padding:9px 11px;font-size:13.5px;margin-top:8px;white-space:pre-wrap}
+.price{font-size:20px;color:var(--orange);font-weight:800}
+.assigned{border-color:#CDE7D7;background:#FCFEFC}
+.addr{background:var(--paper);border-radius:12px;padding:10px;margin-top:10px;font-size:13.5px}
+
+/* ---------- الأزرار ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  background:var(--orange);color:#fff;border:0;border-radius:14px;
+  padding:13px 18px;font-weight:700;font-size:15px;
+  transition:filter .15s ease, transform .08s ease;
+}
+.btn:active{transform:scale(.99)}
+.btn:disabled{opacity:.6}
+.btn svg{width:18px;height:18px}
+.btn.full{width:100%;margin-top:12px}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.btn.danger{background:var(--red);color:#fff}
+.btn.ghost.danger{background:#fff;color:var(--red);border-color:#F0CFCB}
+.btn.small{padding:9px 14px;font-size:13.5px;border-radius:12px;margin-top:10px}
+.btn.tiny{padding:6px 10px;font-size:12.5px;border-radius:10px;margin-top:6px}
+.btn.accept{background:var(--ink)}
+
+/* ---------- الحقول ---------- */
+.lbl{display:block;font-size:13px;color:var(--muted);margin:12px 0 6px;font-weight:600}
+input,textarea,select{
+  width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:13px;
+  background:#fff;font:inherit;color:var(--ink);outline:none;
+}
+input:focus,textarea:focus,select:focus{border-color:var(--orange);box-shadow:0 0 0 3px var(--orange-soft)}
+textarea{resize:vertical}
+select{appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2375716A' stroke-width='2'><path d='M6 9l6 6 6-6'/></svg>");background-repeat:no-repeat;background-position:left 12px center;background-size:18px;padding-left:36px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.switch{display:flex;align-items:center;gap:8px;margin-top:14px;font-size:14px}
+.switch input{width:auto;accent-color:var(--orange)}
+
+/* ---------- الشرائح ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:999px;padding:8px 13px;font-size:13.5px;font-weight:600;
+}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip.locked{opacity:.55}
+.chip .lock{font-size:11px;font-weight:500;color:var(--muted)}
+.chip.on .lock{color:#E9E4DC}
+.zonegroup{margin-top:12px}
+.zonegroup h4{font-size:13px;color:var(--muted);margin-bottom:6px}
+
+/* ---------- السيجمنت ---------- */
+.seg{display:flex;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:4px;gap:4px;margin-bottom:14px}
+.seg button{flex:1;border:0;background:transparent;color:var(--muted);font-weight:700;padding:9px 6px;border-radius:11px}
+.seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(26,26,30,.08)}
+.seg.small button{font-size:13px;padding:8px 4px}
+
+/* ---------- البادجات ---------- */
+.badge{font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.badge.ok{background:var(--green-soft);color:var(--green)}
+.badge.warn{background:var(--amber-soft);color:var(--amber)}
+.badge.info{background:var(--blue-soft);color:var(--blue)}
+.badge.bad{background:var(--red-soft);color:var(--red)}
+.badge.muted{background:#F1EDE6;color:var(--muted)}
+
+/* ---------- الهيرو ---------- */
+.hero{background:var(--ink);color:#fff;border-radius:22px;padding:20px;margin-bottom:6px}
+.hero .hello{font-size:13px;color:#B9B4AC}
+.hero h2{font-size:21px;margin-top:2px}
+.hero .muted{color:#C9C4BC;font-size:13.5px;margin-top:4px}
+.hero .btn{margin-top:16px;background:var(--orange)}
+
+/* ---------- التبويبات السفلية ---------- */
+.tabbar{
+  position:fixed;bottom:0;left:0;right:0;z-index:30;
+  display:flex;justify-content:space-around;
+  background:rgba(255,255,255,.96);backdrop-filter:blur(10px);
+  border-top:1px solid var(--line);
+  padding:8px 6px calc(8px + env(safe-area-inset-bottom));
+}
+.tab{display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--muted);font-size:11px;font-weight:600;padding:4px 10px;border-radius:12px;flex:1}
+.tab .ico{display:block}
+.tab.on{color:var(--orange);background:var(--orange-soft)}
+
+/* ---------- التوست ---------- */
+.toast{
+  position:fixed;bottom:86px;left:50%;transform:translateX(-50%) translateY(14px);
+  background:var(--ink);color:#fff;padding:11px 16px;border-radius:13px;
+  font-size:13.5px;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .18s ease, transform .18s ease;z-index:60;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.toast.bad{background:var(--red)}
+.toast.ok{background:var(--green)}
+
+/* ---------- المودال ---------- */
+.modal-wrap{position:fixed;inset:0;background:rgba(26,26,30,.42);display:flex;align-items:flex-end;justify-content:center;z-index:70;padding:16px}
+.modal{background:#fff;border-radius:22px;padding:18px;width:100%;max-width:480px;max-height:80vh;overflow:auto;animation:up .18s ease}
+@keyframes up{from{transform:translateY(18px);opacity:.6}to{transform:translateY(0);opacity:1}}
+.modal h3{font-size:16px;margin-bottom:8px}
+.modal-body{font-size:14px;color:var(--ink-soft)}
+.modal-body .lbl{margin-top:4px}
+.modal-actions{display:flex;gap:8px;margin-top:16px}
+.modal-actions .btn{flex:1;margin-top:0}
+
+/* ---------- حالات ---------- */
+.loading{display:flex;justify-content:center;padding:80px 0}
+.spin{width:26px;height:26px;border:3px solid var(--line);border-top-color:var(--orange);border-radius:50%;animation:sp .8s linear infinite;display:block}
+@keyframes sp{to{transform:rotate(360deg)}}
+.empty{text-align:center;padding:36px 16px;color:var(--muted)}
+.empty-ico{width:46px;height:46px;border-radius:14px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;margin:0 auto 12px;color:var(--muted)}
+.empty h3{font-size:16px;color:var(--ink);margin-bottom:4px}
+.err{background:var(--red-soft);color:var(--red);border-radius:13px;padding:11px 13px;font-size:13.5px;margin:10px 0}
+.banner{border-radius:14px;padding:12px 14px;font-size:13.5px;margin-bottom:12px;display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.banner.warn{background:var(--amber-soft);color:var(--amber)}
+.banner.bad{background:var(--red-soft);color:var(--red)}
+.banner .btn{margin-top:0}
+
+/* ---------- الصور ---------- */
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.thumb{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:6px 9px;font-size:11.5px;color:var(--muted)}
+.thumb-img{width:74px;height:74px;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:var(--paper)}
+
+/* ---------- المالية ---------- */
+.balance{background:var(--ink);color:#fff;border-radius:22px;padding:20px;margin-bottom:12px}
+.balance .meta{color:#B9B4AC}
+.balance h1{font-size:30px;margin:4px 0}
+.balance.neg-bal{background:var(--red)}
+.txn{padding:10px 0;border-bottom:1px dashed var(--line)}
+.txn:last-child{border-bottom:0}
+.pos{color:var(--green);font-weight:700}
+.neg{color:var(--red);font-weight:700}
+.card.list{padding:8px 15px}
+
+/* ---------- الأدمن ---------- */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:2px}
+.tile .num{font-size:24px;font-weight:800;color:var(--orange)}
+.tile span{font-size:12.5px;color:var(--muted)}
+
+/* ---------- الدخول ---------- */
+.authwrap{max-width:460px;margin:0 auto;padding:34px 18px 40px}
+.authhero{text-align:center;margin-bottom:22px}
+.brandbig{display:flex;align-items:center;justify-content:center;gap:9px;margin-bottom:14px}
+.brandbig .mark{width:34px;height:34px;border-radius:11px}
+.brandbig .wm{font-size:24px}
+.authhero h1{font-size:27px}
+.authhero p{color:var(--muted);font-size:13.5px;margin-top:6px}
+.authcard{padding:18px}
+.authswitch{text-align:center;font-size:13.5px;color:var(--muted);margin-top:14px}
+.authswitch button{background:none;border:0;color:var(--orange);font-weight:700;padding:0}
+.authnote{font-size:11.5px;color:var(--muted);margin-top:14px;text-align:center;line-height:1.7}
+.authfoot{text-align:center;color:var(--muted);font-size:11.5px;margin-top:26px}
+.done{text-align:center;padding:40px 10px}
+.doneico{width:64px;height:64px;border-radius:50%;background:var(--green-soft);color:var(--green);font-size:30px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-weight:700}
+.done h2{font-size:20px}
+.done p{color:var(--muted);font-size:14px;margin-top:6px}
+
+@media (min-width:640px){
+  .tabbar{max-width:560px;margin:0 auto;border-radius:18px 18px 0 0;left:0;right:0}
+}
+
+/* ---------- اختيار الصور ---------- */
+.hidden-file{display:none}
+.filebtn{
+  display:block;text-align:center;padding:14px;margin-top:8px;
+  border:1px dashed #D9D1C4;border-radius:13px;background:var(--paper);
+  color:var(--muted);font-size:13.5px;font-weight:600;cursor:pointer;
+}
+
+</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript>لازم تفعّل الجافاسكريبت في المتصفح عشان التطبيق يشتغل.</noscript>
+<script>
+const St = (function(){
+"use strict";
+
+
+const S = {
+  profile: null,   // صف profiles بتاع المستخدم الحالي
+  tech: null,      // صف technicians لو المستخدم فني
+  settings: null,  // صف app_settings
+  zones: [],
+  areas: [],
+  trades: [],
+};
+function isAdmin() { return !!(S.profile && S.profile.role === 'admin'); }
+function isGM() { return !!(S.profile && S.profile.role === 'admin' && S.profile.admin_role === 'general_manager'); }
+function hasRole(r) { return isGM() || !!(S.profile && S.profile.admin_role === r); }
+
+return { S, isAdmin, isGM, hasRole };
+})();
+
+const Api = (function(){
+"use strict";
+
+
+// =====================================================================
+//  Dawwen Handyman - طبقة الاتصال بـ Supabase
+//  المفتاح المستخدم هنا هو المفتاح العام (publishable) فقط.
+//  كل الحماية على مستوى البيانات بتتم بـ Row Level Security في قاعدة
+//  البيانات، مش بالمفتاح ده.
+// =====================================================================
+const CFG = {
+  url: 'https://ndqniifgpdzhtadzmwkg.supabase.co',
+  key: 'sb_publishable_Efb_jjqiIHYSckoYCGy8eg_BPPBPJFl',
+  // الإيميل الداخلي المشتق من رقم الموبايل. المستخدم عمره ما بيشوفه.
+  mail: 'example.com',
+};
+
+const SKEY = 'dw_session_v1';
+let session = null;
+try { session = JSON.parse(localStorage.getItem(SKEY) || 'null'); } catch (e) { session = null; }
+
+function getSession() { return session; }
+function getUserId() { return session && session.user ? session.user.id : null; }
+
+function saveSession(j) {
+  session = {
+    access_token: j.access_token,
+    refresh_token: j.refresh_token || (session && session.refresh_token) || null,
+    expires_at: Date.now() + ((j.expires_in || 3600) * 1000) - 60000,
+    user: j.user || (session && session.user) || null,
+  };
+  localStorage.setItem(SKEY, JSON.stringify(session));
+}
+function clearSession() { session = null; localStorage.removeItem(SKEY); }
+
+// ---------------- أرقام الموبايل ----------------
+function normPhone(raw) {
+  let d = String(raw || '').replace(/\D/g, '');
+  if (d.startsWith('0020')) d = d.slice(2);
+  if (d.startsWith('20')) { /* already international */ }
+  else if (d.startsWith('0')) d = '20' + d.slice(1);
+  else if (d.length === 10 && d.startsWith('1')) d = '20' + d;
+  return '+' + d;
+}
+function phoneToEmail(raw) {
+  return normPhone(raw).replace('+', '') + '@' + CFG.mail;
+}
+function prettyPhone(p) {
+  const d = String(p || '').replace(/\D/g, '');
+  if (d.startsWith('20') && d.length === 12) return '0' + d.slice(2);
+  return p || '';
+}
+
+class ApiError extends Error {
+  constructor(msg, status, body) { super(msg); this.status = status; this.body = body; }
+}
+
+// ---------------- رسائل الخطأ بالعربي ----------------
+const MSG = [
+  ['technician account is not approved yet', 'حسابك كفني لسه مستني موافقة الإدارة.'],
+  ['this request is not in one of your trades', 'الطلب ده مش من مهنك.'],
+  ['this request is not in one of your areas', 'الطلب ده مش في مناطقك.'],
+  ['this request is not open for offers', 'الطلب ده مش متاح للعروض دلوقتي.'],
+  ['you cannot send an offer on your own request', 'مش ممكن تبعت عرض على طلبك انت.'],
+  ['this request already has an accepted offer', 'الطلب ده اتقبل فيه عرض خلاص.'],
+  ['your balance reached the debt limit', 'رصيدك وصل حد المديونية. اشحن عشان الطلبات ترجعلك.'],
+  ['your balance is below the minimum', 'رصيدك أقل من الحد الأدنى. اشحن الأول.'],
+  ['request status is changed by the system or an admin only', 'حالة الطلب بتتغير من الإدارة أو من النظام بس.'],
+  ['selected_offer_id is set by accepting an offer', 'اختيار الفني بيتم من زرار قبول العرض.'],
+  ['role, admin_role and is_active are changed by an admin only', 'الأدوار بيتغيرها المدير العام بس.'],
+  ['only the general manager can change roles', 'تغيير الأدوار للمدير العام بس.'],
+  ['only the general manager can create an admin', 'إضافة أدمن للمدير العام بس.'],
+  ['this request can no longer be edited', 'الطلب ده مبقاش ينفع يتعدل.'],
+  ['duplicate key value violates unique constraint "offers_request_technician_key"', 'انت بعت عرض على الطلب ده قبل كده.'],
+  ['duplicate key value violates unique constraint "profiles_phone_key"', 'الرقم ده متسجل قبل كده.'],
+  ['duplicate key value violates unique constraint "technician_trades_pkey"', 'المهنة مضافة عندك بالفعل.'],
+  ['duplicate key value violates unique constraint "technician_areas_pkey"', 'المنطقة مضافة عندك بالفعل.'],
+  ['permission denied', 'مش مسموح لك تعمل العملية دي.'],
+  ['row-level security', 'مش مسموح لك تعمل العملية دي.'],
+  ['JWT expired', 'الجلسة انتهت، سجّل دخول تاني.'],
+];
+function explain(body) {
+  const raw = typeof body === 'string' ? body : (body && (body.message || body.msg || body.error_description || body.hint)) || '';
+  const s = String(raw);
+  for (const [needle, ar] of MSG) if (s.toLowerCase().includes(needle.toLowerCase())) return ar;
+  return s || 'حصلت مشكلة، جرّب تاني.';
+}
+
+// ---------------- الجلسة ----------------
+async function refreshSession() {
+  if (!session || !session.refresh_token) return false;
+  const r = await fetch(CFG.url + '/auth/v1/token?grant_type=refresh_token', {
+    method: 'POST',
+    headers: { apikey: CFG.key, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ refresh_token: session.refresh_token }),
+  });
+  if (!r.ok) { clearSession(); return false; }
+  saveSession(await r.json());
+  return true;
+}
+async function ensureFresh() {
+  if (session && session.expires_at && Date.now() > session.expires_at) await refreshSession();
+}
+
+// ---------------- REST ----------------
+async function api(path, opts = {}) {
+  const { method = 'GET', body, prefer, headers = {} } = opts;
+  await ensureFresh();
+  const fire = () => {
+    const h = { apikey: CFG.key, ...headers };
+    if (session) h.Authorization = 'Bearer ' + session.access_token;
+    if (body !== undefined) h['Content-Type'] = 'application/json';
+    if (prefer) h.Prefer = prefer;
+    return fetch(CFG.url + '/rest/v1/' + path, {
+      method, headers: h,
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+  };
+  let res = await fire();
+  if (res.status === 401 && session && session.refresh_token) {
+    if (await refreshSession()) res = await fire();
+  }
+  const text = await res.text();
+  let data = null;
+  if (text) { try { data = JSON.parse(text); } catch (e) { data = text; } }
+  if (!res.ok) throw new ApiError(explain(data), res.status, data);
+  return data;
+}
+
+async function apiCount(path) {
+  await ensureFresh();
+  const h = { apikey: CFG.key, Prefer: 'count=exact', Range: '0-0' };
+  if (session) h.Authorization = 'Bearer ' + session.access_token;
+  const res = await fetch(CFG.url + '/rest/v1/' + path, { headers: h });
+  if (res.status === 401 && session && session.refresh_token) { await refreshSession(); return apiCount(path); }
+  const cr = res.headers.get('content-range') || '';
+  const n = parseInt(cr.split('/')[1] || '0', 10);
+  return isNaN(n) ? 0 : n;
+}
+
+// ---------------- الحساب ----------------
+async function signUp({ phone, password, role, fullName }) {
+  const r = await fetch(CFG.url + '/auth/v1/signup', {
+    method: 'POST',
+    headers: { apikey: CFG.key, 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      email: phoneToEmail(phone),
+      password,
+      data: { role: role === 'technician' ? 'technician' : 'customer', full_name: fullName || null, phone: normPhone(phone) },
+    }),
+  });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) {
+    const code = j.error_code || j.code || '';
+    if (code === 'user_already_exists' || code === 'email_exists') throw new ApiError('الرقم ده متسجل قبل كده. جرّب تسجيل الدخول.', r.status, j);
+    if (code === 'over_email_send_rate_limit') throw new ApiError('السيرفر رفض التسجيل مؤقتًا (حد إرسال الإيميلات). استنى شوية وجرّب تاني.', r.status, j);
+    if (code === 'weak_password') throw new ApiError('الباسورد ضعيف. خليه 8 حروف على الأقل.', r.status, j);
+    throw new ApiError(explain(j) || 'تعذر إنشاء الحساب.', r.status, j);
+  }
+  if (!j.access_token) throw new ApiError('الحساب اتعمل، بس محتاج تأكيد الإيميل قبل الدخول. الإعداد ده لازم يتقفل من لوحة Supabase (Confirm email).', 400, j);
+  saveSession(j);
+  return j;
+}
+
+async function signIn({ phone, password }) {
+  const r = await fetch(CFG.url + '/auth/v1/token?grant_type=password', {
+    method: 'POST',
+    headers: { apikey: CFG.key, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email: phoneToEmail(phone), password }),
+  });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) {
+    const code = j.error_code || '';
+    if (code === 'invalid_credentials') throw new ApiError('الرقم أو الباسورد غلط.', r.status, j);
+    if (code === 'email_not_confirmed') throw new ApiError('الحساب محتاج تأكيد الإيميل. الإعداد ده لازم يتقفل من لوحة Supabase.', r.status, j);
+    throw new ApiError(explain(j) || 'تعذر تسجيل الدخول.', r.status, j);
+  }
+  saveSession(j);
+  return j;
+}
+
+async function signOut() {
+  try {
+    if (session) {
+      await fetch(CFG.url + '/auth/v1/logout', {
+        method: 'POST',
+        headers: { apikey: CFG.key, Authorization: 'Bearer ' + session.access_token },
+      });
+    }
+  } catch (e) { /* ignore */ }
+  clearSession();
+}
+
+async function changePassword(password) {
+  const r = await fetch(CFG.url + '/auth/v1/user', {
+    method: 'PUT',
+    headers: { apikey: CFG.key, Authorization: 'Bearer ' + session.access_token, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ password }),
+  });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new ApiError(j.msg || j.message || 'تعذر تغيير الباسورد.', r.status, j);
+  return true;
+}
+
+// ---------------- الصور ----------------
+async function uploadPhoto(file, requestId, idx) {
+  const uid = getUserId();
+  const ext = ((file.name || '').split('.').pop() || 'jpg').toLowerCase().replace(/[^a-z0-9]/g, '') || 'jpg';
+  const path = uid + '/' + requestId + '/' + Date.now() + '-' + idx + '.' + ext;
+  const r = await fetch(CFG.url + '/storage/v1/object/request-images/' + path, {
+    method: 'POST',
+    headers: {
+      apikey: CFG.key,
+      Authorization: 'Bearer ' + session.access_token,
+      'Content-Type': file.type || 'image/jpeg',
+      'x-upsert': 'true',
+    },
+    body: file,
+  });
+  if (!r.ok) throw new ApiError('تعذر رفع الصورة.', r.status, await r.text());
+  return path;
+}
+
+const urlCache = new Map();
+async function photoUrl(path) {
+  if (urlCache.has(path)) return urlCache.get(path);
+  const r = await fetch(CFG.url + '/storage/v1/object/sign/request-images/' + path, {
+    method: 'POST',
+    headers: { apikey: CFG.key, Authorization: 'Bearer ' + session.access_token, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ expiresIn: 86400 }),
+  });
+  if (!r.ok) return null;
+  const j = await r.json().catch(() => ({}));
+  const url = j.signedURL ? CFG.url + '/storage/v1' + j.signedURL : null;
+  if (url) urlCache.set(path, url);
+  return url;
+}
+
+return { CFG, getSession, getUserId, clearSession, normPhone, phoneToEmail, prettyPhone, ApiError, explain, api, apiCount, signUp, signIn, signOut, changePassword, uploadPhoto, photoUrl };
+})();
+
+const Ui = (function(){
+"use strict";
+
+
+// =====================================================================
+//  عناصر الواجهة المشتركة
+// =====================================================================
+const $ = (sel, root = document) => root.querySelector(sel);
+const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+
+function esc(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+function money(n) {
+  const v = Number(n || 0);
+  const s = v.toLocaleString('en-US', { maximumFractionDigits: 2 });
+  return s + ' ج.م';
+}
+
+function dt(iso) {
+  if (!iso) return '';
+  const d = new Date(iso);
+  if (isNaN(d)) return '';
+  const today = new Date();
+  const sameDay = d.toDateString() === today.toDateString();
+  const date = d.toLocaleDateString('ar-EG-u-nu-latn', { day: 'numeric', month: 'long' });
+  const time = d.toLocaleTimeString('ar-EG-u-nu-latn', { hour: 'numeric', minute: '2-digit' });
+  return sameDay ? 'النهاردة ' + time : date + ' - ' + time;
+}
+
+const REQ_STATUS = {
+  pending_approval: ['مستني المراجعة', 'warn'],
+  approved: ['متاح للعروض', 'ok'],
+  assigned: ['اتفق على فني', 'info'],
+  completed: ['خلص', 'ok'],
+  cancelled: ['ملغي', 'muted'],
+  rejected: ['مرفوض', 'bad'],
+  expired: ['منتهي', 'muted'],
+};
+const TECH_STATUS = {
+  pending: ['مستني الاعتماد', 'warn'],
+  approved: ['معتمد', 'ok'],
+  suspended: ['موقوف', 'bad'],
+  rejected: ['مرفوض', 'bad'],
+};
+const OFFER_STATUS = {
+  pending: ['مستني رد العميل', 'warn'],
+  accepted: ['مقبول', 'ok'],
+  rejected: ['مش مقبول', 'muted'],
+  withdrawn: ['مسحوب', 'muted'],
+};
+
+function reqStatus(s) { return REQ_STATUS[s] || [s, 'muted']; }
+function techStatus(s) { return TECH_STATUS[s] || [s, 'muted']; }
+function offerStatus(s) { return OFFER_STATUS[s] || [s, 'muted']; }
+
+function badge(label, kind) {
+  return '<span class="badge ' + (kind || 'muted') + '">' + esc(label) + '</span>';
+}
+
+// ---------------- التوست ----------------
+let toastTimer = null;
+function toast(msg, kind) {
+  let el = $('#toast');
+  if (!el) {
+    el = document.createElement('div');
+    el.id = 'toast';
+    document.body.appendChild(el);
+  }
+  el.className = 'toast show ' + (kind || '');
+  el.textContent = msg;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { el.className = 'toast'; }, 3200);
+}
+
+// ---------------- المودال ----------------
+function modal({ title, body, okLabel = 'تأكيد', cancelLabel = 'إلغاء', danger = false }) {
+  return new Promise((resolve) => {
+    const wrap = document.createElement('div');
+    wrap.className = 'modal-wrap';
+    wrap.innerHTML =
+      '<div class="modal">' +
+        '<h3>' + esc(title) + '</h3>' +
+        '<div class="modal-body">' + (body || '') + '</div>' +
+        '<div class="modal-actions">' +
+          '<button class="btn ghost" data-x="cancel">' + esc(cancelLabel) + '</button>' +
+          '<button class="btn ' + (danger ? 'danger' : '') + '" data-x="ok">' + esc(okLabel) + '</button>' +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(wrap);
+    const close = (val) => { wrap.remove(); resolve(val); };
+    wrap.addEventListener('click', (e) => {
+      const x = e.target.getAttribute && e.target.getAttribute('data-x');
+      if (x === 'ok') {
+        const input = wrap.querySelector('textarea,input');
+        close(input ? input.value.trim() : true);
+      } else if (x === 'cancel') close(null);
+      else if (e.target === wrap) close(null);
+    });
+  });
+}
+
+function confirmBox(title, text, okLabel) {
+  return modal({ title, body: '<p>' + esc(text || '') + '</p>', okLabel: okLabel || 'تأكيد' })
+    .then((v) => v === true);
+}
+
+function promptBox(title, label, { placeholder = '', okLabel = 'حفظ', value = '', textarea = false, required = false } = {}) {
+  const field = textarea
+    ? '<textarea rows="3" placeholder="' + esc(placeholder) + '">' + esc(value) + '</textarea>'
+    : '<input type="text" placeholder="' + esc(placeholder) + '" value="' + esc(value) + '">';
+  const body = '<label class="lbl">' + esc(label) + '</label>' + field +
+    (required ? '<p class="hint">مطلوب</p>' : '');
+  return modal({ title, body, okLabel }).then((v) => {
+    if (v === null) return null;
+    if (required && !v) { toast('اكتب حاجة الأول', 'bad'); return null; }
+    return v;
+  });
+}
+
+// ---------------- الأيقونات ----------------
+const ICON = {
+  home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.6 12 3.5l8.5 7.1"/><path d="M5.8 9.6V20.5h12.4V9.6"/></svg>',
+  list: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 6.5h12M8 12h12M8 17.5h12"/><circle cx="4.2" cy="6.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="4.2" cy="12" r="1.1" fill="currentColor" stroke="none"/><circle cx="4.2" cy="17.5" r="1.1" fill="currentColor" stroke="none"/></svg>',
+  users: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c0-3 2.5-5 5.5-5s5.5 2 5.5 5"/><path d="M16 5.5a3 3 0 0 1 0 5.8M17 15.2c2.1.5 3.5 2.2 3.5 4.8"/></svg>',
+  wallet: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/><circle cx="16.5" cy="14.5" r="1.1" fill="currentColor" stroke="none"/></svg>',
+  gear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 3.2v2.2M12 18.6v2.2M4.6 12H2.4M21.6 12h-2.2M6.8 6.8 5.2 5.2M18.8 18.8l-1.6-1.6M17.2 6.8l1.6-1.6M5.2 18.8l1.6-1.6"/></svg>',
+  plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
+  back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>',
+  user: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.3 3-5.6 7-5.6s7 2.3 7 5.6"/></svg>',
+};
+
+// ---------------- الهيكل ----------------
+function mark() {
+  return '<span class="mark" aria-hidden="true"><span class="dot"></span></span>';
+}
+
+const NAVS = {
+  customer: [
+    { href: '#/c/home', label: 'طلباتي', icon: 'list' },
+    { href: '#/c/new', label: 'طلب جديد', icon: 'plus' },
+    { href: '#/c/account', label: 'حسابي', icon: 'user' },
+  ],
+  technician: [
+    { href: '#/t/feed', label: 'الطلبات', icon: 'list' },
+    { href: '#/t/wallet', label: 'المحفظة', icon: 'wallet' },
+    { href: '#/t/profile', label: 'ملفي', icon: 'user' },
+  ],
+  admin: [
+    { href: '#/a/home', label: 'الرئيسية', icon: 'home' },
+    { href: '#/a/requests', label: 'الطلبات', icon: 'list' },
+    { href: '#/a/techs', label: 'الفنيين', icon: 'users' },
+    { href: '#/a/wallet', label: 'الشحن', icon: 'wallet' },
+    { href: '#/a/manage', label: 'الإدارة', icon: 'gear' },
+  ],
+};
+
+function shell({ role, active, title, back, content }) {
+  const nav = NAVS[role] || [];
+  const tabs = nav.map((n) =>
+    '<a class="tab' + (n.href === active ? ' on' : '') + '" href="' + n.href + '">' +
+      '<span class="ico">' + ICON[n.icon] + '</span><span>' + n.label + '</span></a>').join('');
+  return '' +
+    '<header class="topbar">' +
+      '<div class="brand">' + mark() + '<span class="wm">دوّن</span></div>' +
+      (title ? '<h1 class="ttl">' + esc(title) + '</h1>' : '') +
+      (back ? '<a class="backbtn" href="' + back + '" aria-label="رجوع">' + ICON.back + '</a>' : '') +
+    '</header>' +
+    '<main class="page">' + content + '</main>' +
+    (tabs ? '<nav class="tabbar">' + tabs + '</nav>' : '');
+}
+
+function loading() {
+  return '<div class="loading"><span class="spin"></span></div>';
+}
+
+function emptyState(title, text, cta) {
+  return '<div class="empty"><div class="empty-ico">' + ICON.list + '</div>' +
+    '<h3>' + esc(title) + '</h3><p>' + esc(text || '') + '</p>' + (cta || '') + '</div>';
+}
+
+function errBox(e) {
+  return '<div class="err">' + esc(e && e.message ? e.message : 'حصلت مشكلة، جرّب تاني.') + '</div>';
+}
+
+return { $, $$, esc, money, dt, reqStatus, techStatus, offerStatus, badge, toast, modal, confirmBox, promptBox, ICON, mark, shell, loading, emptyState, errBox };
+})();
+
+const Core = (function(){
+"use strict";
+const { getSession, getUserId, api, signOut } = Api;
+const { S } = St;
+const { toast, loading } = Ui;
+
+
+
+
+
+
+const app = document.getElementById('app');
+function paint(html) { app.innerHTML = html; window.scrollTo(0, 0); }
+
+// ---------------- تحميل البيانات الأساسية ----------------
+async function loadProfile() {
+  const uid = getUserId();
+  let rows = await api('profiles?select=id,role,admin_role,full_name,phone,email,is_active&id=eq.' + uid);
+  if (!rows || !rows.length) {
+    // الاحتياط: لو الـtrigger ما اشتغلش
+    const meta = (getSession() && getSession().user && getSession().user.user_metadata) || {};
+    await api('profiles', {
+      method: 'POST',
+      body: { id: uid, role: meta.role === 'technician' ? 'technician' : 'customer', full_name: meta.full_name || null, phone: meta.phone || null },
+      prefer: 'return=representation',
+    });
+    rows = await api('profiles?select=id,role,admin_role,full_name,phone,email,is_active&id=eq.' + uid);
+  }
+  S.profile = rows[0];
+  if (S.profile.role === 'technician') {
+    const t = await api('technicians?select=*&profile_id=eq.' + uid);
+    S.tech = t && t.length ? t[0] : null;
+  }
+  return S.profile;
+}
+
+async function loadSettings() {
+  if (S.settings) return S.settings;
+  const rows = await api('app_settings?select=*&id=eq.1');
+  S.settings = rows && rows[0] ? rows[0] : { commission_percent: 20, min_technician_balance: 100, debt_limit: 500, grace_period_days: 30, require_request_approval: true };
+  return S.settings;
+}
+
+async function loadCatalog(force) {
+  if (S.zones.length && !force) return;
+  const [zones, areas, trades] = await Promise.all([
+    api('zones?select=*&order=sort_order'),
+    api('areas?select=*&order=sort_order'),
+    api('trades?select=*&order=sort_order'),
+  ]);
+  S.zones = zones || []; S.areas = areas || []; S.trades = trades || [];
+}
+
+function homeFor() {
+  if (!S.profile) return '#/auth';
+  if (S.profile.role === 'admin') return '#/a/home';
+  if (S.profile.role === 'technician') return '#/t/feed';
+  return '#/c/home';
+}
+
+async function refreshMe() {
+  await loadProfile();
+  if (S.profile.role === 'technician') {
+    const t = await api('technicians?select=*&profile_id=eq.' + getUserId());
+    S.tech = t && t.length ? t[0] : null;
+  }
+}
+
+
+function logout() {
+  signOut().then(() => { S.profile = null; S.tech = null; location.replace('#/auth'); });
+}
+
+return { paint, loadProfile, loadSettings, loadCatalog, homeFor, refreshMe, logout };
+})();
+
+const AuthScr = (function(){
+"use strict";
+const { signIn, signUp, normPhone } = Api;
+const { esc, mark, toast } = Ui;
+
+
+let role = 'customer';
+let mode = 'login';
+
+function authScreen() {
+  const app = document.getElementById('app');
+  app.innerHTML = '' +
+  '<div class="authwrap">' +
+    '<div class="authhero">' +
+      '<div class="brandbig">' + mark() + '<span class="wm">دوّن</span></div>' +
+      '<h1>الصنايعية</h1>' +
+      '<p>اطلب صنايعي في منطقتك، والفني هو اللي بيحدد سعره.</p>' +
+    '</div>' +
+    '<div class="card authcard">' +
+      '<div class="seg">' +
+        '<button data-role="customer" class="' + (role === 'customer' ? 'on' : '') + '">عميل</button>' +
+        '<button data-role="technician" class="' + (role === 'technician' ? 'on' : '') + '">فني</button>' +
+      '</div>' +
+      '<form id="authform" autocomplete="on">' +
+        (mode === 'signup'
+          ? '<label class="lbl">الاسم</label><input name="full_name" type="text" placeholder="اسمك" autocomplete="name">'
+          : '') +
+        '<label class="lbl">رقم الموبايل</label>' +
+        '<input name="phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="username" dir="ltr">' +
+        '<label class="lbl">الباسورد</label>' +
+        '<input name="password" type="password" placeholder="8 حروف على الأقل" autocomplete="' + (mode === 'signup' ? 'new-password' : 'current-password') + '" dir="ltr">' +
+        '<button class="btn full" type="submit" id="authbtn">' +
+          (mode === 'signup' ? 'اعمل حساب' : 'دخول') +
+        '</button>' +
+      '</form>' +
+      '<div class="authswitch">' +
+        (mode === 'signup'
+          ? 'عندك حساب؟ <button type="button" data-mode="login">سجّل دخول</button>'
+          : 'أول مرة؟ <button type="button" data-mode="signup">اعمل حساب جديد</button>') +
+      '</div>' +
+      '<p class="authnote">بندخل برقم الموبايل والباسورد. كود التحقق على واتساب هييجي في تحديث بعدين.</p>' +
+    '</div>' +
+    '<p class="authfoot">دوّن — تطبيق الصنايعية</p>' +
+  '</div>';
+
+  app.querySelectorAll('.seg button').forEach((b) => {
+    b.onclick = () => { role = b.dataset.role; authScreen(); };
+  });
+  app.querySelectorAll('[data-mode]').forEach((b) => {
+    b.onclick = () => { mode = b.dataset.mode; authScreen(); };
+  });
+
+  const form = app.querySelector('#authform');
+  form.onsubmit = async (e) => {
+    e.preventDefault();
+    const btn = app.querySelector('#authbtn');
+    const fd = new FormData(form);
+    const phone = String(fd.get('phone') || '').trim();
+    const password = String(fd.get('password') || '');
+    const fullName = String(fd.get('full_name') || '').trim();
+
+    if (normPhone(phone).replace(/\D/g, '').length < 11) { toast('اكتب رقم موبايل صح', 'bad'); return; }
+    if (password.length < 8) { toast('الباسورد 8 حروف على الأقل', 'bad'); return; }
+    if (mode === 'signup' && !fullName) { toast('اكتب اسمك', 'bad'); return; }
+
+    btn.disabled = true;
+    btn.textContent = 'لحظة...';
+    try {
+      if (mode === 'signup') {
+        await signUp({ phone, password, role, fullName });
+      } else {
+        await signIn({ phone, password });
+      }
+      location.hash = '#/boot';
+      window.dispatchEvent(new HashChangeEvent('hashchange'));
+    } catch (err) {
+      toast(err.message || 'حصلت مشكلة', 'bad');
+      btn.disabled = false;
+      btn.textContent = mode === 'signup' ? 'اعمل حساب' : 'دخول';
+    }
+  };
+}
+
+return { authScreen };
+})();
+
+const CustScr = (function(){
+"use strict";
+const { api, getUserId, uploadPhoto, photoUrl, changePassword, prettyPhone } = Api;
+const { S } = St;
+const { loadCatalog, paint, logout } = Core;
+const { shell, esc, money, dt, reqStatus, badge, toast, confirmBox, loading, emptyState, errBox, ICON, $, $$ } = Ui;
+
+
+async function home() {
+  const uid = getUserId();
+  const rows = await api('requests?select=id,title,status,created_at,trade:trades(name_ar),area:areas!requests_area_id_fkey(name_ar),offers!offers_request_id_fkey(count)&customer_id=eq.' + uid + '&order=created_at.desc');
+  const cards = rows.map((r) => {
+    const st = reqStatus(r.status);
+    const n = r.offers && r.offers[0] ? r.offers[0].count : 0;
+    return '<a class="card tap" href="#/c/req/' + r.id + '">' +
+      '<div class="row between"><h3 class="cardtitle">' + esc(r.title) + '</h3>' + badge(st[0], st[1]) + '</div>' +
+      '<p class="meta">' + esc((r.trade && r.trade.name_ar) || '') + ' · ' + esc((r.area && r.area.name_ar) || '') + '</p>' +
+      '<p class="meta dim">' + dt(r.created_at) + (n ? ' · ' + n + ' عرض' : '') + '</p>' +
+    '</a>';
+  }).join('');
+
+  paint(shell({
+    role: 'customer', active: '#/c/home', title: 'طلباتي',
+    content:
+      '<div class="hero">' +
+        '<p class="hello">أهلاً ' + esc((S.profile.full_name || '').split(' ')[0] || 'بيك') + '</p>' +
+        '<h2>محتاج صنايعي؟</h2>' +
+        '<p class="muted">اكتب مشكلتك، حدد منطقتك، واستقبل عروض من الفنيين.</p>' +
+        '<a class="btn full" href="#/c/new">' + ICON.plus + ' طلب جديد</a>' +
+      '</div>' +
+      (rows.length ? '<h3 class="secttl">طلباتك</h3>' + cards
+        : emptyState('مفيش طلبات لسه', 'أول ما تعمل طلب، هيتابع هنا لحد ما تختار الفني.', '<a class="btn ghost" href="#/c/new">اعمل طلب</a>')),
+  }));
+}
+
+async function newRequest() {
+  await loadCatalog();
+  const zones = S.zones.filter((z) => z.is_active);
+  paint(shell({
+    role: 'customer', active: '#/c/new', title: 'طلب جديد', back: '#/c/home',
+    content:
+      '<form id="reqform" class="stack">' +
+        '<div class="card">' +
+          '<label class="lbl">المنطقة</label>' +
+          '<select name="zone_id" id="zone">' + zones.map((z) => '<option value="' + z.id + '">' + esc(z.name_ar) + '</option>').join('') + '</select>' +
+          '<label class="lbl">المنطقة الفرعية</label>' +
+          '<select name="area_id" id="area"></select>' +
+          '<label class="lbl">المهنة</label>' +
+          '<div class="chips" id="trades"></div>' +
+          '<p class="hint" id="tradenote"></p>' +
+        '</div>' +
+        '<div class="card">' +
+          '<label class="lbl">عنوان مختصر للمشكلة</label>' +
+          '<input name="title" type="text" placeholder="مثال: حنفية في الحمام بتنقط" maxlength="80">' +
+          '<label class="lbl">تفاصيل المشكلة</label>' +
+          '<textarea name="description" rows="4" placeholder="اكتب كل حاجة تساعد الفني يفهم الشغل قبل ما يجي"></textarea>' +
+          '<label class="lbl">العنوان بالتفصيل</label>' +
+          '<input name="address_text" type="text" placeholder="الحي، الشارع، رقم العمارة، الدور">' +
+          '<p class="hint">العنوان ورقم تليفونك بيظهروا للفني بعد ما تختار عرضه بس.</p>' +
+        '</div>' +
+        '<div class="card">' +
+          '<label class="lbl">صور (اختياري، لحد 4 صور)</label>' +
+          '<input type="file" id="photos" accept="image/*" multiple class="hidden-file">' +
+          '<label class="filebtn" for="photos" id="filebtn">اختار صور من الموبايل</label>' +
+          '<div class="thumbs" id="preview"></div>' +
+        '</div>' +
+        '<button class="btn full" type="submit" id="sendbtn">ابعت الطلب للمراجعة</button>' +
+        '<p class="hint center">طلبك بيتراجع من الإدارة قبل ما ينشر للفنيين.</p>' +
+      '</form>',
+  }));
+
+  const zoneSel = $('#zone'), areaSel = $('#area'), tradeWrap = $('#trades');
+  let pickedTrade = null;
+  let availability = {};
+
+  async function fillAreas() {
+    const areas = S.areas.filter((a) => a.zone_id === zoneSel.value && a.is_active);
+    areaSel.innerHTML = areas.map((a) => '<option value="' + a.id + '">' + esc(a.name_ar) + '</option>').join('');
+    await fillTrades();
+  }
+  async function fillTrades() {
+    const areaId = areaSel.value;
+    const rows = await api('area_trade_availability?select=trade_id,technician_count,is_available&area_id=eq.' + areaId);
+    availability = {};
+    rows.forEach((r) => { availability[r.trade_id] = r.technician_count; });
+    const trades = S.trades.filter((t) => t.is_active);
+    tradeWrap.innerHTML = trades.map((t) => {
+      const n = availability[t.id] || 0;
+      return '<button type="button" class="chip' + (pickedTrade === t.id ? ' on' : '') + (n ? '' : ' locked') + '" data-trade="' + t.id + '">' +
+        esc(t.name_ar) + (n ? '' : ' <span class="lock">قريبًا</span>') + '</button>';
+    }).join('');
+    if (pickedTrade && !availability[pickedTrade]) pickedTrade = null;
+    $('#tradenote').textContent = Object.keys(availability).some((k) => availability[k] > 0)
+      ? 'المهن اللي عليها "قريبًا" لسه مفيش فيها فنيين معتمدين في المنطقة دي.'
+      : 'لسه مفيش فنيين معتمدين في المنطقة دي. هنفتحها أول ما ينضموا.';
+    tradeWrap.querySelectorAll('.chip').forEach((b) => {
+      b.onclick = () => {
+        const id = b.dataset.trade;
+        if (!availability[id]) { toast('لسه مفيش فنيين في المهنة دي في المنطقة', 'bad'); return; }
+        pickedTrade = id;
+        fillTrades();
+      };
+    });
+  }
+  zoneSel.onchange = fillAreas;
+  areaSel.onchange = fillTrades;
+  await fillAreas();
+
+  const photosInput = $('#photos');
+  photosInput.onchange = () => {
+    const files = Array.from(photosInput.files || []).slice(0, 4);
+    $('#preview').innerHTML = files.map((f) => '<span class="thumb">' + esc(f.name.slice(0, 12)) + '</span>').join('');
+    const fb = $('#filebtn');
+    if (fb) fb.textContent = files.length ? files.length + ' صور مختارة' : 'اختار صور من الموبايل';
+  };
+
+  $('#reqform').onsubmit = async (e) => {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    const title = String(fd.get('title') || '').trim();
+    const desc = String(fd.get('description') || '').trim();
+    if (!pickedTrade) { toast('اختار المهنة', 'bad'); return; }
+    if (title.length < 5) { toast('اكتب عنوان واضح للمشكلة', 'bad'); return; }
+    if (desc.length < 10) { toast('اكتب تفاصيل أكتر', 'bad'); return; }
+    const btn = $('#sendbtn');
+    btn.disabled = true; btn.textContent = 'بيبعت...';
+    try {
+      const body = {
+        customer_id: getUserId(),
+        zone_id: zoneSel.value,
+        area_id: areaSel.value,
+        trade_id: pickedTrade,
+        title, description: desc,
+        address_text: String(fd.get('address_text') || '').trim() || null,
+      };
+      const created = await api('requests', { method: 'POST', body, prefer: 'return=representation' });
+      const req = created[0];
+      const files = Array.from(photosInput.files || []).slice(0, 4);
+      let i = 0;
+      for (const f of files) {
+        const path = await uploadPhoto(f, req.id, i);
+        i++;
+        await api('request_images', { method: 'POST', body: { request_id: req.id, storage_path: path, position: i } });
+      }
+      paint(shell({
+        role: 'customer', active: '#/c/home', title: 'تم',
+        content: '<div class="done">' +
+          '<div class="doneico">✓</div>' +
+          '<h2>طلبك وصل</h2>' +
+          '<p>طلبك مستني مراجعة الإدارة، وبعد ما يتنشر هيوصلك عروض من الفنيين في منطقتك.</p>' +
+          '<a class="btn full" href="#/c/home">تمام</a>' +
+        '</div>',
+      }));
+    } catch (err) {
+      toast(err.message || 'تعذر إرسال الطلب', 'bad');
+      btn.disabled = false; btn.textContent = 'ابعت الطلب للمراجعة';
+    }
+  };
+}
+
+async function requestDetail(id) {
+  const rows = await api('requests?select=*,trade:trades(name_ar),area:areas!requests_area_id_fkey(name_ar),zone:zones(name_ar)&id=eq.' + id);
+  if (!rows.length) { paint(shell({ role: 'customer', active: '#/c/home', title: 'طلب', back: '#/c/home', content: errBox({ message: 'الطلب مش موجود' }) })); return; }
+  const r = rows[0];
+  const [imgs, offers] = await Promise.all([
+    api('request_images?select=*&request_id=eq.' + id + '&order=position'),
+    api('offers?select=*&request_id=eq.' + id + '&order=price.asc'),
+  ]);
+  const st = reqStatus(r.status);
+
+  let assigned = null;
+  if (r.selected_offer_id) {
+    const o = offers.find((x) => x.id === r.selected_offer_id);
+    if (o) {
+      const p = await api('profiles?select=id,full_name,phone&id=eq.' + o.technician_id);
+      assigned = { offer: o, tech: p[0] || null };
+    }
+  }
+
+  const canAccept = r.status === 'approved';
+  const offerCards = offers.map((o) => {
+    const ol = o.status === 'accepted' ? ['مقبول', 'ok'] : o.status === 'pending' ? ['مستني ردك', 'warn'] : o.status === 'rejected' ? ['اترفض', 'muted'] : ['مسحوب', 'muted'];
+    return '<div class="card offer">' +
+      '<div class="row between"><strong class="price">' + money(o.price) + '</strong>' + badge(ol[0], ol[1]) + '</div>' +
+      '<p class="meta">' + (o.duration_days ? 'المدة: ' + o.duration_days + ' يوم' : 'المدة: مش محددة') + '</p>' +
+      (o.note ? '<p class="note">' + esc(o.note) + '</p>' : '') +
+      (canAccept && o.status === 'pending'
+        ? '<button class="btn full accept" data-offer="' + o.id + '">اختار العرض ده</button>'
+        : '') +
+    '</div>';
+  }).join('');
+
+  paint(shell({
+    role: 'customer', active: '#/c/home', title: 'تفاصيل الطلب', back: '#/c/home',
+    content:
+      '<div class="card">' +
+        '<div class="row between"><h2 class="cardtitle">' + esc(r.title) + '</h2>' + badge(st[0], st[1]) + '</div>' +
+        '<p class="meta">' + esc(r.trade.name_ar) + ' · ' + esc(r.area.name_ar) + '</p>' +
+        '<p class="body">' + esc(r.description) + '</p>' +
+        (r.address_text ? '<p class="meta dim">العنوان: ' + esc(r.address_text) + '</p>' : '') +
+        '<p class="meta dim">' + dt(r.created_at) + '</p>' +
+        (imgs.length ? '<div class="thumbs">' + imgs.map((im) => '<img class="thumb-img" data-path="' + esc(im.storage_path) + '" alt="">').join('') + '</div>' : '') +
+        (r.status === 'pending_approval' ? '<p class="hint">طلبك مستني مراجعة الإدارة.</p>' : '') +
+        (r.status === 'rejected' ? '<p class="err">الطلب اترفض' + (r.admin_note ? ': ' + esc(r.admin_note) : '') + '</p>' : '') +
+      '</div>' +
+      (assigned
+        ? '<div class="card assigned">' +
+            '<h3 class="secttl">الفني اللي هيعمل الشغل</h3>' +
+            '<p class="row between"><strong>' + esc((assigned.tech && assigned.tech.full_name) || 'فني') + '</strong>' + badge('مقبول', 'ok') + '</p>' +
+            '<p class="meta">السعر المتفق عليه: ' + money(assigned.offer.price) + '</p>' +
+            (assigned.tech && assigned.tech.phone ? '<a class="btn ghost full" href="tel:' + esc(prettyPhone(assigned.tech.phone)) + '" dir="ltr">' + esc(prettyPhone(assigned.tech.phone)) + '</a>' : '') +
+          '</div>'
+        : '<h3 class="secttl">العروض (' + offers.filter((o) => o.status === 'pending').length + ')</h3>' +
+          (offers.length ? offerCards : '<p class="muted center pad">لسه مفيش عروض. أول ما فني يبعت عرض هيظهر هنا.</p>')),
+  }));
+
+  $$('img[data-path]').forEach(async (img) => {
+    const u = await photoUrl(img.dataset.path);
+    if (u) img.src = u;
+  });
+
+  $$('button[data-offer]').forEach((b) => {
+    b.onclick = async () => {
+      const ok = await confirmBox('تأكيد اختيار العرض', 'لو اخترت العرض ده، بيتقفل الطلب على الفني ده، وهيتخصم من رصيده عمولة التطبيق. متأكد؟', 'أيوه اختار');
+      if (!ok) return;
+      b.disabled = true;
+      try {
+        await api('offers?id=eq.' + b.dataset.offer, { method: 'PATCH', body: { status: 'accepted' } });
+        toast('تم اختيار الفني', 'ok');
+        requestDetail(id);
+      } catch (e) {
+        toast(e.message || 'تعذر اختيار العرض', 'bad');
+        b.disabled = false;
+      }
+    };
+  });
+}
+
+async function account() {
+  paint(shell({
+    role: 'customer', active: '#/c/account', title: 'حسابي',
+    content:
+      '<div class="card">' +
+        '<h3 class="cardtitle">' + esc(S.profile.full_name || 'بدون اسم') + '</h3>' +
+        '<p class="meta" dir="ltr">' + esc(prettyPhone(S.profile.phone)) + '</p>' +
+      '</div>' +
+      '<div class="card">' +
+        '<label class="lbl">تغيير الباسورد</label>' +
+        '<input id="newpass" type="password" placeholder="الباسورد الجديد" dir="ltr">' +
+        '<button class="btn ghost full" id="chpass">حفظ الباسورد</button>' +
+      '</div>' +
+      '<button class="btn ghost full" id="out">خروج</button>',
+  }));
+  $('#chpass').onclick = async () => {
+    const v = $('#newpass').value;
+    if (v.length < 8) { toast('الباسورد 8 حروف على الأقل', 'bad'); return; }
+    try { await changePassword(v); toast('اتغير', 'ok'); $('#newpass').value = ''; }
+    catch (e) { toast(e.message, 'bad'); }
+  };
+  $('#out').onclick = () => logout();
+}
+
+return { home, newRequest, requestDetail, account };
+})();
+
+const TechScr = (function(){
+"use strict";
+const { api, getUserId, photoUrl, prettyPhone } = Api;
+const { S } = St;
+const { loadCatalog, paint, refreshMe, logout } = Core;
+const { shell, esc, money, dt, reqStatus, techStatus, offerStatus, badge, toast, confirmBox, emptyState, errBox, ICON, $, $$ } = Ui;
+
+
+function statusBanner() {
+  if (!S.tech) {
+    return '<div class="banner warn">ملفك كفني لسه ما اتعملش. كمّله عشان توصلك الطلبات.' +
+      '<a class="btn small" href="#/t/profile">كمّل ملفي</a></div>';
+  }
+  const st = techStatus(S.tech.status);
+  if (S.tech.status === 'pending') {
+    return '<div class="banner warn">' + badge(st[0], st[1]) + ' حسابك مستني اعتماد الإدارة. أول ما يتعتمد هتوصلك الطلبات في مناطقك ومهنك.</div>';
+  }
+  if (S.tech.status === 'suspended' || S.tech.status === 'rejected') {
+    return '<div class="banner bad">' + badge(st[0], st[1]) + ' حسابك ' + (S.tech.status === 'suspended' ? 'موقوف' : 'مرفوض') + '. كلم الإدارة.</div>';
+  }
+  const bal = Number(S.tech.balance || 0);
+  const set = S.settings || {};
+  const debt = Number(set.debt_limit || 500);
+  const min = Number(set.min_technician_balance || 100);
+  if (bal <= -debt) {
+    return '<div class="banner bad">رصيدك وصل -' + debt + ' ج.م. لازم تشحن عشان الطلبات ترجعلك.<a class="btn small" href="#/t/wallet">المحفظة</a></div>';
+  }
+  if (bal < min) {
+    const days = Number(set.grace_period_days || 30);
+    const approved = S.tech.approved_at ? new Date(S.tech.approved_at) : null;
+    const graceEnd = approved ? new Date(approved.getTime() + days * 86400000) : null;
+    if (graceEnd && graceEnd > new Date()) {
+      return '<div class="banner warn">رصيدك ' + money(bal) + ' (أقل من الحد الأدنى ' + money(min) + ')، لكن معاك فترة سماح لحد ' +
+        graceEnd.toLocaleDateString('ar-EG-u-nu-latn', { day: 'numeric', month: 'long' }) + ' تقدر تشتغل فيها. اشحن قبل ما تخلص.</div>';
+    }
+    return '<div class="banner warn">رصيدك ' + money(bal) + '، أقل من الحد الأدنى (' + money(min) + '). اشحن عشان تقدر تبعت عروض.</div>';
+  }
+  return '';
+}
+
+async function feed() {
+  await loadCatalog();
+  await refreshMe();
+  const rows = await api('technician_request_feed?select=*&status=eq.approved&order=created_at.desc&limit=50');
+  const cards = rows.map((r) => {
+    const mine = r.my_price != null;
+    return '<a class="card tap" href="#/t/req/' + r.id + '">' +
+      '<div class="row between"><h3 class="cardtitle">' + esc(r.title) + '</h3>' +
+        (mine ? badge('قدمت عرض', 'info') : badge('متاح', 'ok')) + '</div>' +
+      '<p class="meta">' + esc(r.trade_name) + ' · ' + esc(r.area_name) + '</p>' +
+      '<p class="meta dim">' + dt(r.created_at) + (r.image_count ? ' · ' + r.image_count + ' صورة' : '') +
+        (mine ? ' · عرضك: ' + money(r.my_price) : '') + '</p>' +
+    '</a>';
+  }).join('');
+
+  paint(shell({
+    role: 'technician', active: '#/t/feed', title: 'الطلبات المتاحة',
+    content: statusBanner() +
+      (rows.length ? cards : emptyState('مفيش طلبات دلوقتي',
+        S.tech && S.tech.status === 'approved'
+          ? 'أول ما يوصل طلب في مهنتك ومنطقتك هيظهر هنا.'
+          : 'كمّل ملفك واستنى الاعتماد عشان توصلك الطلبات.')) +
+      '<p class="hint center pad">بتشوف الطلبات اللي في مهنك ومناطقك بس، والعنوان بيظهر بعد ما العميل يختار عرضك.</p>',
+  }));
+}
+
+async function requestDetail(id) {
+  await loadCatalog();
+  const rows = await api('technician_request_feed?select=*&id=eq.' + id);
+  if (!rows.length) {
+    paint(shell({ role: 'technician', active: '#/t/feed', title: 'طلب', back: '#/t/feed', content: errBox({ message: 'الطلب مش متاح لك' }) }));
+    return;
+  }
+  const r = rows[0];
+  const mine = (await api('offers?select=*&request_id=eq.' + id + '&technician_id=eq.' + getUserId()))[0] || null;
+  const st = reqStatus(r.status);
+  const imgs = await api('request_images?select=*&request_id=eq.' + id + '&order=position').catch(() => []);
+
+  const offerBlock = mine
+    ? '<div class="card">' +
+        '<div class="row between"><h3 class="secttl">عرضك</h3>' + badge(offerStatus(mine.status)[0], offerStatus(mine.status)[1]) + '</div>' +
+        '<p class="price">' + money(mine.price) + '</p>' +
+        (mine.duration_days ? '<p class="meta">المدة: ' + mine.duration_days + ' يوم</p>' : '') +
+        (mine.note ? '<p class="note">' + esc(mine.note) + '</p>' : '') +
+        (mine.status === 'pending'
+          ? '<div class="row gap"><button class="btn ghost" id="editoffer">تعديل العرض</button>' +
+            '<button class="btn ghost danger" id="withdraw">سحب العرض</button></div>'
+          : '') +
+      '</div>'
+    : '<form class="card" id="offerform">' +
+        '<h3 class="secttl">ابعت عرضك</h3>' +
+        '<label class="lbl">سعرك (ج.م)</label>' +
+        '<input name="price" type="number" min="1" step="1" inputmode="numeric" placeholder="500">' +
+        '<label class="lbl">المدة (أيام) - اختياري</label>' +
+        '<input name="duration_days" type="number" min="1" step="1" inputmode="numeric" placeholder="1">' +
+        '<label class="lbl">ملاحظة للعميل - اختياري</label>' +
+        '<textarea name="note" rows="2" placeholder="مثال: السعر شامل الخامات"></textarea>' +
+        '<button class="btn full" type="submit" id="sendoffer">ابعت العرض</button>' +
+        '<p class="hint">لو العميل اختار عرضك، بتتحسب عمولة التطبيق من رصيدك، وبيظهرلك عنوانه وتليفونه.</p>' +
+      '</form>';
+
+  paint(shell({
+    role: 'technician', active: '#/t/feed', title: 'تفاصيل الطلب', back: '#/t/feed',
+    content:
+      '<div class="card">' +
+        '<div class="row between"><h2 class="cardtitle">' + esc(r.title) + '</h2>' + badge(st[0], st[1]) + '</div>' +
+        '<p class="meta">' + esc(r.trade_name) + ' · ' + esc(r.area_name) + ' · ' + esc(r.zone_name) + '</p>' +
+        '<p class="body">' + esc(r.description) + '</p>' +
+        '<p class="meta dim">' + dt(r.created_at) + '</p>' +
+        (imgs.length ? '<div class="thumbs">' + imgs.map((im) => '<img class="thumb-img" data-path="' + esc(im.storage_path) + '" alt="">').join('') + '</div>' : '') +
+        (r.address_text
+          ? '<div class="addr"><strong>العنوان:</strong> ' + esc(r.address_text) + (r.address_notes ? '<br>' + esc(r.address_notes) : '') + '</div>'
+          : '<p class="hint">العنوان بيظهر بعد ما العميل يختار عرضك.</p>') +
+      '</div>' +
+      offerBlock,
+  }));
+
+  $$('img[data-path]').forEach(async (img) => {
+    const u = await photoUrl(img.dataset.path);
+    if (u) img.src = u;
+  });
+
+  const form = $('#offerform');
+  if (form) {
+    form.onsubmit = async (e) => {
+      e.preventDefault();
+      const fd = new FormData(form);
+      const price = Number(fd.get('price'));
+      if (!price || price <= 0) { toast('اكتب سعر صح', 'bad'); return; }
+      const btn = $('#sendoffer');
+      btn.disabled = true; btn.textContent = 'بيبعت...';
+      try {
+        await api('offers', {
+          method: 'POST',
+          body: {
+            request_id: id,
+            price,
+            duration_days: fd.get('duration_days') ? Number(fd.get('duration_days')) : null,
+            note: String(fd.get('note') || '').trim() || null,
+          },
+        });
+        toast('عرضك اتبعت', 'ok');
+        requestDetail(id);
+      } catch (err) {
+        toast(err.message || 'تعذر إرسال العرض', 'bad');
+        btn.disabled = false; btn.textContent = 'ابعت العرض';
+      }
+    };
+  }
+  const editBtn = $('#editoffer');
+  if (editBtn) {
+    editBtn.onclick = async () => {
+      const p = await promptBox('تعديل السعر', 'السعر الجديد (ج.م)', { value: mine.price, required: true });
+      if (p === null) return;
+      const price = Number(p);
+      if (!price || price <= 0) { toast('سعر غير صحيح', 'bad'); return; }
+      try { await api('offers?id=eq.' + mine.id, { method: 'PATCH', body: { price } }); toast('اتعدل', 'ok'); requestDetail(id); }
+      catch (e) { toast(e.message, 'bad'); }
+    };
+  }
+  const wBtn = $('#withdraw');
+  if (wBtn) {
+    wBtn.onclick = async () => {
+      const ok = await confirmBox('سحب العرض', 'هيتشال عرضك من الطلب ده. متأكد؟', 'اسحب');
+      if (!ok) return;
+      try { await api('offers?id=eq.' + mine.id, { method: 'PATCH', body: { status: 'withdrawn' } }); toast('اتسحب', 'ok'); requestDetail(id); }
+      catch (e) { toast(e.message, 'bad'); }
+    };
+  }
+}
+
+async function profile() {
+  await loadCatalog();
+  await refreshMe();
+  if (!S.tech) {
+    paint(shell({
+      role: 'technician', active: '#/t/profile', title: 'ملفي',
+      content: '<div class="card center pad">' +
+        '<h2>لسه ملفك كفني ما اتعملش</h2>' +
+        '<p class="muted">هنعمل ملفك، تختار مهنك ومناطقك، وبعدها الإدارة بتعتمدك.</p>' +
+        '<button class="btn full" id="create">اعمل ملفي</button>' +
+      '</div>',
+    }));
+    $('#create').onclick = async (e) => {
+      e.target.disabled = true;
+      try {
+        await api('technicians', { method: 'POST', body: { profile_id: getUserId() } });
+        await refreshMe();
+        profile();
+      } catch (err) { toast(err.message, 'bad'); e.target.disabled = false; }
+    };
+    return;
+  }
+
+  const [myTrades, myAreas] = await Promise.all([
+    api('technician_trades?select=trade_id&technician_id=eq.' + getUserId()),
+    api('technician_areas?select=area_id&technician_id=eq.' + getUserId()),
+  ]);
+  const tradeSet = new Set(myTrades.map((x) => x.trade_id));
+  const areaSet = new Set(myAreas.map((x) => x.area_id));
+  const st = techStatus(S.tech.status);
+
+  const tradesHtml = S.trades.filter((t) => t.is_active).map((t) =>
+    '<button type="button" class="chip' + (tradeSet.has(t.id) ? ' on' : '') + '" data-trade="' + t.id + '">' + esc(t.name_ar) + '</button>').join('');
+
+  const areasHtml = S.zones.filter((z) => z.is_active).map((z) => {
+    const list = S.areas.filter((a) => a.zone_id === z.id && a.is_active);
+    return '<div class="zonegroup"><h4>' + esc(z.name_ar) + '</h4><div class="chips">' +
+      list.map((a) => '<button type="button" class="chip' + (areaSet.has(a.id) ? ' on' : '') + '" data-area="' + a.id + '">' + esc(a.name_ar) + '</button>').join('') +
+      '</div></div>';
+  }).join('');
+
+  paint(shell({
+    role: 'technician', active: '#/t/profile', title: 'ملفي',
+    content:
+      statusBanner() +
+      '<div class="card">' +
+        '<div class="row between"><h3 class="cardtitle">' + esc(S.profile.full_name || '') + '</h3>' + badge(st[0], st[1]) + '</div>' +
+        '<p class="meta" dir="ltr">' + esc(prettyPhone(S.profile.phone)) + '</p>' +
+      '</div>' +
+      '<form class="card stack" id="profileform">' +
+        '<label class="lbl">نبذة عنك</label>' +
+        '<textarea name="bio" rows="2" placeholder="مثال: سباك خبرة 10 سنين، شغل في التجمع">' + esc(S.tech.bio || '') + '</textarea>' +
+        '<label class="lbl">سنين الخبرة</label>' +
+        '<input name="years_experience" type="number" min="0" max="60" inputmode="numeric" value="' + (S.tech.years_experience != null ? S.tech.years_experience : '') + '">' +
+        '<label class="lbl">رقم واتساب (لو مختلف)</label>' +
+        '<input name="whatsapp_phone" type="tel" dir="ltr" placeholder="01xxxxxxxxx" value="' + esc(S.tech.whatsapp_phone || '') + '">' +
+        '<label class="switch"><input type="checkbox" name="is_available" ' + (S.tech.is_available ? 'checked' : '') + '> متاح لاستقبال طلبات</label>' +
+      '</form>' +
+      '<div class="card"><h3 class="secttl">مهنك</h3><div class="chips" id="trades">' + tradesHtml + '</div></div>' +
+      '<div class="card"><h3 class="secttl">مناطقك</h3>' + areasHtml + '</div>' +
+      '<button class="btn full" id="save">حفظ</button>' +
+      '<button class="btn ghost full" id="out">خروج</button>',
+  }));
+
+  $$('#trades .chip').forEach((b) => b.onclick = () => b.classList.toggle('on'));
+  $$('.zonegroup .chip').forEach((b) => b.onclick = () => b.classList.toggle('on'));
+  $('#out').onclick = () => logout();
+
+  $('#save').onclick = async () => {
+    const btn = $('#save');
+    btn.disabled = true; btn.textContent = 'بيحفظ...';
+    try {
+      const f = $('#profileform');
+      const fd = new FormData(f);
+      await api('technicians?profile_id=eq.' + getUserId(), {
+        method: 'PATCH',
+        body: {
+          bio: String(fd.get('bio') || '').trim() || null,
+          years_experience: fd.get('years_experience') !== '' ? Number(fd.get('years_experience')) : null,
+          whatsapp_phone: String(fd.get('whatsapp_phone') || '').trim() || null,
+          is_available: !!fd.get('is_available'),
+        },
+      });
+      const trades = $$('#trades .chip.on').map((b) => ({ technician_id: getUserId(), trade_id: b.dataset.trade }));
+      const areas = $$('.zonegroup .chip.on').map((b) => ({ technician_id: getUserId(), area_id: b.dataset.area }));
+      await api('technician_trades?technician_id=eq.' + getUserId(), { method: 'DELETE' });
+      if (trades.length) await api('technician_trades', { method: 'POST', body: trades });
+      await api('technician_areas?technician_id=eq.' + getUserId(), { method: 'DELETE' });
+      if (areas.length) await api('technician_areas', { method: 'POST', body: areas });
+      toast('اتحفظ', 'ok');
+      await refreshMe();
+      profile();
+    } catch (e) {
+      toast(e.message || 'تعذر الحفظ', 'bad');
+      btn.disabled = false; btn.textContent = 'حفظ';
+    }
+  };
+}
+
+async function wallet() {
+  await refreshMe();
+  if (!S.tech) { paint(shell({ role: 'technician', active: '#/t/wallet', title: 'المحفظة', content: errBox({ message: 'ملفك كفني لسه ما اتعملش' }) })); return; }
+  const txns = await api('technician_transactions?select=*&technician_id=eq.' + getUserId() + '&order=created_at.desc&limit=60');
+  const set = S.settings || {};
+  const bal = Number(S.tech.balance || 0);
+  const debt = Number(set.debt_limit || 500);
+  const TYPES = { topup: 'شحن رصيد', commission: 'عمولة', refund: 'استرداد', adjustment: 'تسوية' };
+  const list = txns.map((t) =>
+    '<div class="txn">' +
+      '<div class="row between"><strong>' + esc(TYPES[t.type] || t.type) + '</strong>' +
+        '<span class="' + (t.amount > 0 ? 'pos' : 'neg') + '">' + (t.amount > 0 ? '+' : '') + money(t.amount) + '</span></div>' +
+      '<p class="meta dim">' + dt(t.created_at) + (t.balance_after != null ? ' · الرصيد بعدها ' + money(t.balance_after) : '') + '</p>' +
+      (t.note && t.type !== 'commission' ? '<p class="meta">' + esc(t.note) + '</p>' : '') +
+    '</div>').join('');
+
+  paint(shell({
+    role: 'technician', active: '#/t/wallet', title: 'المحفظة',
+    content:
+      '<div class="balance ' + (bal < 0 ? 'neg-bal' : '') + '">' +
+        '<p class="meta">رصيدك</p>' +
+        '<h1>' + money(bal) + '</h1>' +
+        '<p class="meta">الحد الأدنى ' + money(set.min_technician_balance || 100) + ' · أقصى مديونية -' + money(debt) + '</p>' +
+      '</div>' +
+      '<div class="card">' +
+        '<p class="hint">الشحن بيتم بالكاش أو فودافون كاش / إنستاباي مع الإدارة، وبعدها بيتحط في رصيدك هنا.</p>' +
+      '</div>' +
+      '<h3 class="secttl">حركة الرصيد</h3>' +
+      (txns.length ? '<div class="card list">' + list + '</div>' : '<p class="muted center pad">مفيش حركات لسه.</p>'),
+  }));
+}
+
+return { feed, requestDetail, profile, wallet };
+})();
+
+const AdminScr = (function(){
+"use strict";
+const { api, apiCount, getUserId, prettyPhone } = Api;
+const { S, isGM, hasRole } = St;
+const { loadCatalog, loadSettings, paint, logout } = Core;
+const { shell, esc, money, dt, reqStatus, techStatus, badge, toast, confirmBox, promptBox, emptyState, errBox, $, $$ } = Ui;
+
+
+const ADMIN_LABEL = { general_manager: 'مدير عام', finance: 'شحن ومتابعة', requests: 'متابعة طلبات' };
+
+async function home() {
+  await loadSettings();
+  const [pr, pt, ta] = await Promise.all([
+    apiCount('requests?select=id&status=eq.pending_approval'),
+    apiCount('technicians?select=profile_id&status=eq.pending'),
+    apiCount('technicians?select=profile_id&status=eq.approved'),
+  ]);
+  paint(shell({
+    role: 'admin', active: '#/a/home', title: 'لوحة الإدارة',
+    content:
+      '<div class="card">' +
+        '<p class="meta">أهلاً ' + esc(S.profile.full_name || '') + ' · ' + esc(ADMIN_LABEL[S.profile.admin_role] || '') + '</p>' +
+      '</div>' +
+      '<div class="tiles">' +
+        '<a class="tile" href="#/a/requests"><span class="num">' + pr + '</span><span>طلب مستني الموافقة</span></a>' +
+        '<a class="tile" href="#/a/techs"><span class="num">' + pt + '</span><span>فني مستني الاعتماد</span></a>' +
+        '<a class="tile" href="#/a/techs"><span class="num">' + ta + '</span><span>فني معتمد</span></a>' +
+      '</div>' +
+      '<div class="card">' +
+        '<h3 class="secttl">إعدادات شغالة</h3>' +
+        '<p class="meta">العمولة ' + esc(String(S.settings.commission_percent)) + '% · الحد الأدنى ' + money(S.settings.min_technician_balance) +
+        ' · أقصى مديونية ' + money(S.settings.debt_limit) + ' · سماح الفني الجديد ' + esc(String(S.settings.grace_period_days)) + ' يوم</p>' +
+        (S.settings.require_request_approval ? '<p class="meta">الطلبات بتتراجع قبل النشر: أيوه</p>' : '<p class="meta">الطلبات بتنشر أوتوماتيك</p>') +
+      '</div>',
+  }));
+}
+
+const TABS = [
+  ['pending_approval', 'مستنية الموافقة'],
+  ['approved', 'منشورة'],
+  ['all', 'كلها'],
+];
+let reqTab = 'pending_approval';
+
+async function requests() {
+  const q = 'requests?select=*,customer:profiles!requests_customer_id_fkey(full_name,phone),trade:trades(name_ar),area:areas!requests_area_id_fkey(name_ar),zone:zones(name_ar),offers!offers_request_id_fkey(count)&order=created_at.desc&limit=60' +
+    (reqTab === 'all' ? '' : '&status=eq.' + reqTab);
+  const rows = await api(q);
+  const tabs = '<div class="seg small">' + TABS.map((t) =>
+    '<button data-tab="' + t[0] + '" class="' + (reqTab === t[0] ? 'on' : '') + '">' + t[1] + '</button>').join('') + '</div>';
+
+  const cards = rows.map((r) => {
+    const st = reqStatus(r.status);
+    const n = r.offers && r.offers[0] ? r.offers[0].count : 0;
+    return '<div class="card">' +
+      '<div class="row between"><h3 class="cardtitle">' + esc(r.title) + '</h3>' + badge(st[0], st[1]) + '</div>' +
+      '<p class="meta">' + esc(r.trade.name_ar) + ' · ' + esc(r.zone.name_ar) + ' / ' + esc(r.area.name_ar) + '</p>' +
+      '<p class="body sm">' + esc(r.description) + '</p>' +
+      '<p class="meta dim">' + esc((r.customer && r.customer.full_name) || '') + ' · ' + esc(prettyPhone(r.customer && r.customer.phone)) + ' · ' + dt(r.created_at) + ' · ' + n + ' عرض</p>' +
+      (r.admin_note ? '<p class="meta">ملاحظة: ' + esc(r.admin_note) + '</p>' : '') +
+      (r.status === 'pending_approval'
+        ? '<div class="row gap"><button class="btn small" data-approve="' + r.id + '">وافق وانشر</button>' +
+          '<button class="btn small ghost danger" data-reject="' + r.id + '">ارفض</button></div>'
+        : '') +
+      (r.status === 'approved' ? '<div class="row gap"><button class="btn small ghost" data-close="' + r.id + '">اقفل الطلب</button></div>' : '') +
+    '</div>';
+  }).join('');
+
+  paint(shell({
+    role: 'admin', active: '#/a/requests', title: 'الطلبات',
+    content: tabs + (rows.length ? cards : emptyState('مفيش طلبات هنا', 'الطلبات الجديدة بتظهر هنا للمراجعة.')),
+  }));
+
+  $$('[data-tab]').forEach((b) => b.onclick = () => { reqTab = b.dataset.tab; requests(); });
+  $$('[data-approve]').forEach((b) => b.onclick = async () => {
+    b.disabled = true;
+    try { await api('requests?id=eq.' + b.dataset.approve, { method: 'PATCH', body: { status: 'approved' } }); toast('اتنشر', 'ok'); requests(); }
+    catch (e) { toast(e.message, 'bad'); b.disabled = false; }
+  });
+  $$('[data-reject]').forEach((b) => b.onclick = async () => {
+    const note = await promptBox('رفض الطلب', 'سبب الرفض (بيظهر للعميل)', { textarea: true, okLabel: 'ارفض' });
+    if (note === null) return;
+    try { await api('requests?id=eq.' + b.dataset.reject, { method: 'PATCH', body: { status: 'rejected', admin_note: note || null } }); toast('اترفض', 'ok'); requests(); }
+    catch (e) { toast(e.message, 'bad'); }
+  });
+  $$('[data-close]').forEach((b) => b.onclick = async () => {
+    const ok = await confirmBox('قفل الطلب', 'هيتقفل الطلب ومش هيظهر تاني للفنيين.', 'اقفل');
+    if (!ok) return;
+    try { await api('requests?id=eq.' + b.dataset.close, { method: 'PATCH', body: { status: 'cancelled' } }); toast('اتقفل', 'ok'); requests(); }
+    catch (e) { toast(e.message, 'bad'); }
+  });
+}
+
+let techTab = 'pending';
+
+async function techs() {
+  const q = 'technicians?select=*,profile:profiles!technicians_profile_id_fkey(full_name,phone)&order=created_at.desc&limit=80' +
+    (techTab === 'all' ? '' : '&status=eq.' + techTab);
+  const rows = await api(q);
+  const trades = await api('technician_trades?select=technician_id,trade:trades(name_ar)');
+  const areas = await api('technician_areas?select=technician_id,area:areas(name_ar)');
+  const byTech = (list) => {
+    const m = {};
+    list.forEach((x) => { (m[x.technician_id] = m[x.technician_id] || []).push((x.trade || x.area || {}).name_ar); });
+    return m;
+  };
+  const tmap = byTech(trades), amap = byTech(areas);
+  const tabs = '<div class="seg small">' +
+    '<button data-tab="pending" class="' + (techTab === 'pending' ? 'on' : '') + '">مستنيين</button>' +
+    '<button data-tab="approved" class="' + (techTab === 'approved' ? 'on' : '') + '">معتمدين</button>' +
+    '<button data-tab="all" class="' + (techTab === 'all' ? 'on' : '') + '">الكل</button></div>';
+
+  const cards = rows.map((t) => {
+    const st = techStatus(t.status);
+    return '<div class="card">' +
+      '<div class="row between"><h3 class="cardtitle">' + esc((t.profile && t.profile.full_name) || 'فني') + '</h3>' + badge(st[0], st[1]) + '</div>' +
+      '<p class="meta" dir="ltr">' + esc(prettyPhone(t.profile && t.profile.phone)) + '</p>' +
+      '<p class="meta">مهن: ' + esc((tmap[t.profile_id] || []).join('، ') || '—') + '</p>' +
+      '<p class="meta">مناطق: ' + esc((amap[t.profile_id] || []).join('، ') || '—') + '</p>' +
+      '<p class="meta dim">الرصيد ' + money(t.balance) + ' · ' + dt(t.created_at) + '</p>' +
+      (isGM()
+        ? '<div class="row gap">' +
+            (t.status !== 'approved' ? '<button class="btn small" data-approve="' + t.profile_id + '">اعتمد</button>' : '') +
+            (t.status === 'approved' ? '<button class="btn small ghost danger" data-suspend="' + t.profile_id + '">وقف</button>' : '') +
+          '</div>'
+        : '<p class="hint">اعتماد الفنيين من صلاحية المدير العام.</p>') +
+    '</div>';
+  }).join('');
+
+  paint(shell({
+    role: 'admin', active: '#/a/techs', title: 'الفنيين',
+    content: tabs + (rows.length ? cards : emptyState('مفيش فنيين هنا', 'الفنيين اللي بيسجلوا بيظهرون هنا للاعتماد.')),
+  }));
+
+  $$('[data-tab]').forEach((b) => b.onclick = () => { techTab = b.dataset.tab; techs(); });
+  $$('[data-approve]').forEach((b) => b.onclick = async () => {
+    b.disabled = true;
+    try { await api('technicians?profile_id=eq.' + b.dataset.approve, { method: 'PATCH', body: { status: 'approved' } }); toast('اتعتمد', 'ok'); techs(); }
+    catch (e) { toast(e.message, 'bad'); b.disabled = false; }
+  });
+  $$('[data-suspend]').forEach((b) => b.onclick = async () => {
+    const ok = await confirmBox('وقف الفني', 'هيوقف استقبال الطلبات لحد ما تعتمده تاني.', 'وقف');
+    if (!ok) return;
+    try { await api('technicians?profile_id=eq.' + b.dataset.suspend, { method: 'PATCH', body: { status: 'suspended' } }); toast('اتوقف', 'ok'); techs(); }
+    catch (e) { toast(e.message, 'bad'); }
+  });
+}
+
+let walletQuery = '';
+
+async function wallet() {
+  await loadSettings();
+  let rows = await api('technicians?select=*,profile:profiles!technicians_profile_id_fkey(full_name,phone)&order=created_at.desc&limit=100');
+  if (walletQuery) {
+    const q = walletQuery.replace(/\s/g, '');
+    const qd = q.replace(/\D/g, '');
+    rows = rows.filter((t) => {
+      const name = (t.profile && t.profile.full_name) || '';
+      const phone = prettyPhone(t.profile && t.profile.phone);
+      return name.includes(q) || (qd && phone.replace(/\D/g, '').includes(qd));
+    });
+  }
+  const cards = rows.map((t) =>
+    '<div class="card">' +
+      '<div class="row between"><h3 class="cardtitle">' + esc((t.profile && t.profile.full_name) || 'فني') + '</h3>' +
+        '<strong class="' + (Number(t.balance) < 0 ? 'neg' : '') + '">' + money(t.balance) + '</strong></div>' +
+      '<p class="meta" dir="ltr">' + esc(prettyPhone(t.profile && t.profile.phone)) + '</p>' +
+      '<div class="row gap">' +
+        '<button class="btn small" data-topup="' + t.profile_id + '" data-name="' + esc((t.profile && t.profile.full_name) || '') + '">شحن</button>' +
+        '<button class="btn small ghost" data-history="' + t.profile_id + '">كشف الحركة</button>' +
+      '</div>' +
+    '</div>').join('');
+
+  paint(shell({
+    role: 'admin', active: '#/a/wallet', title: 'شحن الرصيد',
+    content:
+      '<div class="card"><label class="lbl">دوّر على فني بالرقم أو الاسم</label>' +
+        '<input id="q" type="text" placeholder="01xxxxxxxxx أو اسم الفني" value="' + esc(walletQuery) + '">' +
+      '</div>' +
+      (hasRole('finance') ? '' : '<div class="banner warn">الشحن من صلاحية "شحن ومتابعة" أو المدير العام.</div>') +
+      (rows.length ? cards : emptyState('مفيش نتايج', 'جرّب رقم تاني.')),
+  }));
+
+  const q = $('#q');
+  q.onkeydown = (e) => { if (e.key === 'Enter') { walletQuery = q.value.trim(); wallet(); } };
+
+  $$('[data-topup]').forEach((b) => b.onclick = async () => {
+    const amount = await promptBox('شحن رصيد — ' + b.dataset.name, 'المبلغ (ج.م)', { placeholder: '200', required: true });
+    if (amount === null) return;
+    const v = Number(amount);
+    if (!v || v <= 0) { toast('مبلغ غير صحيح', 'bad'); return; }
+    const note = await promptBox('ملاحظة الشحن', 'طريقة الدفع أو ملاحظة (اختياري)', { placeholder: 'فودافون كاش' });
+    try {
+      await api('technician_transactions', {
+        method: 'POST',
+        body: { technician_id: b.dataset.topup, type: 'topup', amount: v, note: note || null, created_by: getUserId() },
+      });
+      toast('اتشحن', 'ok');
+      wallet();
+    } catch (e) { toast(e.message, 'bad'); }
+  });
+
+  $$('[data-history]').forEach((b) => b.onclick = () => history(b.dataset.history));
+}
+
+async function history(techId) {
+  const rows = await api('technician_transactions?select=*&technician_id=eq.' + techId + '&order=created_at.desc&limit=40');
+  const TYPES = { topup: 'شحن', commission: 'عمولة', refund: 'استرداد', adjustment: 'تسوية' };
+  const body = rows.length ? rows.map((t) =>
+    '<div class="txn"><div class="row between"><strong>' + esc(TYPES[t.type] || t.type) + '</strong>' +
+    '<span class="' + (t.amount > 0 ? 'pos' : 'neg') + '">' + (t.amount > 0 ? '+' : '') + money(t.amount) + '</span></div>' +
+    '<p class="meta dim">' + dt(t.created_at) + '</p>' + (t.note ? '<p class="meta">' + esc(t.note) + '</p>' : '') + '</div>').join('')
+    : '<p class="muted">مفيش حركات.</p>';
+  const card = document.createElement('div');
+  card.className = 'modal-wrap';
+  card.innerHTML = '<div class="modal"><h3>كشف حركة الرصيد</h3><div class="modal-body">' + body + '</div>' +
+    '<div class="modal-actions"><button class="btn" data-x="ok">تمام</button></div></div>';
+  document.body.appendChild(card);
+  card.addEventListener('click', (e) => {
+    if (e.target === card || (e.target.dataset && e.target.dataset.x === 'ok')) card.remove();
+  });
+}
+
+async function manage() {
+  await loadCatalog(true);
+  await loadSettings();
+  const admins = await api('profiles?select=id,full_name,phone,admin_role,role&role=eq.admin&order=created_at');
+  const zoneBlocks = S.zones.map((z) => {
+    const areas = S.areas.filter((a) => a.zone_id === z.id);
+    return '<div class="card">' +
+      '<div class="row between"><h3 class="cardtitle">' + esc(z.name_ar) + '</h3>' +
+        '<button class="btn tiny ghost" data-ztoggle="' + z.id + '" data-on="' + (z.is_active ? '1' : '0') + '">' + (z.is_active ? 'إيقاف' : 'تفعيل') + '</button></div>' +
+      '<div class="list">' + areas.map((a) =>
+        '<div class="row between line"><span>' + esc(a.name_ar) + '</span>' +
+        '<button class="btn tiny ghost" data-atoggle="' + a.id + '" data-on="' + (a.is_active ? '1' : '0') + '">' + (a.is_active ? 'إيقاف' : 'تفعيل') + '</button></div>').join('') + '</div>' +
+      '<button class="btn tiny" data-addarea="' + z.id + '">+ منطقة فرعية</button>' +
+    '</div>';
+  }).join('');
+
+  const tradeRows = S.trades.map((t) =>
+    '<div class="row between line"><span>' + esc(t.name_ar) + '</span>' +
+    '<button class="btn tiny ghost" data-ttoggle="' + t.id + '" data-on="' + (t.is_active ? '1' : '0') + '">' + (t.is_active ? 'إيقاف' : 'تفعيل') + '</button></div>').join('');
+
+  paint(shell({
+    role: 'admin', active: '#/a/manage', title: 'الإدارة',
+    content:
+      '<div class="card">' +
+        '<h3 class="secttl">فريق الإدارة</h3>' +
+        admins.map((a) => '<div class="row between line"><span>' + esc(a.full_name || a.phone || '') + ' — ' + esc(ADMIN_LABEL[a.admin_role] || '') + '</span></div>').join('') +
+        (isGM() ? '<button class="btn tiny" id="addadmin">+ أدمن جديد</button>' : '<p class="hint">إضافة الأدمن من صلاحية المدير العام.</p>') +
+      '</div>' +
+      '<div class="card">' +
+        '<h3 class="secttl">إعدادات التطبيق</h3>' +
+        '<div class="grid2">' +
+          '<label class="lbl">العمولة %<input id="s_comm" type="number" step="0.5" value="' + esc(String(S.settings.commission_percent)) + '"></label>' +
+          '<label class="lbl">الحد الأدنى للرصيد<input id="s_min" type="number" step="10" value="' + esc(String(S.settings.min_technician_balance)) + '"></label>' +
+          '<label class="lbl">أقصى مديونية<input id="s_debt" type="number" step="50" value="' + esc(String(S.settings.debt_limit)) + '"></label>' +
+          '<label class="lbl">سماح الفني الجديد (يوم)<input id="s_grace" type="number" step="1" value="' + esc(String(S.settings.grace_period_days)) + '"></label>' +
+        '</div>' +
+        '<label class="switch"><input type="checkbox" id="s_appr" ' + (S.settings.require_request_approval ? 'checked' : '') + '> الطلبات تتراجع قبل النشر</label>' +
+        (isGM() ? '<button class="btn full" id="savesettings">حفظ الإعدادات</button>' : '<p class="hint">تعديل الإعدادات من صلاحية المدير العام.</p>') +
+      '</div>' +
+      '<h3 class="secttl">المناطق</h3>' + zoneBlocks +
+      '<button class="btn ghost full" id="addzone">+ منطقة جديدة</button>' +
+      '<h3 class="secttl">المهن</h3>' +
+      '<div class="card"><div class="list">' + tradeRows + '</div>' +
+        '<button class="btn tiny" id="addtrade">+ مهنة جديدة</button></div>' +
+      '<button class="btn ghost full" id="out">خروج</button>',
+  }));
+
+  $('#out').onclick = () => logout();
+
+  $('#addadmin').onclick = async () => {
+    const phone = await promptBox('أدمن جديد', 'رقم موبايل الأدمن (لازم يكون عامل حساب في التطبيق)', { placeholder: '01xxxxxxxxx', required: true });
+    if (phone === null) return;
+    try {
+      const p = await api('profiles?select=id,full_name&phone=eq.' + encodeURIComponent(prettyPhone(phone) === phone ? phone : prettyPhone(phone)));
+      let rows = p;
+      if (!rows.length) rows = await api('profiles?select=id,full_name&phone=eq.' + encodeURIComponent(phone));
+      if (!rows.length) { toast('مفيش حساب بالرقم ده. لازم يعمل حساب الأول.', 'bad'); return; }
+      const role = await promptBox('صلاحية الأدمن', 'اكتب: general_manager أو finance أو requests', { value: 'requests', required: true });
+      if (role === null) return;
+      if (!['general_manager', 'finance', 'requests'].includes(role)) { toast('صلاحية غير معروفة', 'bad'); return; }
+      await api('profiles?id=eq.' + rows[0].id, { method: 'PATCH', body: { role: 'admin', admin_role: role } });
+      toast('اتضاف', 'ok');
+      manage();
+    } catch (e) { toast(e.message, 'bad'); }
+  };
+
+  $('#savesettings').onclick = async () => {
+    try {
+      await api('app_settings?id=eq.1', {
+        method: 'PATCH',
+        body: {
+          commission_percent: Number($('#s_comm').value),
+          min_technician_balance: Number($('#s_min').value),
+          debt_limit: Number($('#s_debt').value),
+          grace_period_days: Number($('#s_grace').value),
+          require_request_approval: $('#s_appr').checked,
+          updated_by: getUserId(),
+        },
+      });
+      S.settings = null;
+      await loadSettings();
+      toast('اتحفظ', 'ok');
+      manage();
+    } catch (e) { toast(e.message, 'bad'); }
+  };
+
+  $$('[data-ztoggle]').forEach((b) => b.onclick = async () => {
+    try { await api('zones?id=eq.' + b.dataset.ztoggle, { method: 'PATCH', body: { is_active: b.dataset.on !== '1' } }); manage(); }
+    catch (e) { toast(e.message, 'bad'); }
+  });
+  $$('[data-atoggle]').forEach((b) => b.onclick = async () => {
+    try { await api('areas?id=eq.' + b.dataset.atoggle, { method: 'PATCH', body: { is_active: b.dataset.on !== '1' } }); manage(); }
+    catch (e) { toast(e.message, 'bad'); }
+  });
+  $$('[data-ttoggle]').forEach((b) => b.onclick = async () => {
+    try { await api('trades?id=eq.' + b.dataset.ttoggle, { method: 'PATCH', body: { is_active: b.dataset.on !== '1' } }); manage(); }
+    catch (e) { toast(e.message, 'bad'); }
+  });
+  $$('[data-addarea]').forEach((b) => b.onclick = async () => {
+    const name = await promptBox('منطقة فرعية جديدة', 'الاسم', { placeholder: 'التجمع السادس', required: true });
+    if (name === null) return;
+    try {
+      await api('areas', { method: 'POST', body: { zone_id: b.dataset.addarea, slug: 'area-' + Date.now(), name_ar: name, sort_order: 99 } });
+      toast('اتضافت', 'ok'); manage();
+    } catch (e) { toast(e.message, 'bad'); }
+  });
+  $('#addzone').onclick = async () => {
+    const name = await promptBox('منطقة جديدة', 'اسم المنطقة', { placeholder: 'المعادي', required: true });
+    if (name === null) return;
+    try {
+      await api('zones', { method: 'POST', body: { slug: 'zone-' + Date.now(), name_ar: name, sort_order: 99 } });
+      toast('اتضافت', 'ok'); manage();
+    } catch (e) { toast(e.message, 'bad'); }
+  };
+  $('#addtrade').onclick = async () => {
+    const name = await promptBox('مهنة جديدة', 'اسم المهنة', { placeholder: 'حدادة', required: true });
+    if (name === null) return;
+    try {
+      await api('trades', { method: 'POST', body: { slug: 'trade-' + Date.now(), name_ar: name, sort_order: 99 } });
+      toast('اتضافت', 'ok'); manage();
+    } catch (e) { toast(e.message, 'bad'); }
+  };
+}
+
+return { home, requests, techs, wallet, manage };
+})();
+
+const Boot = (function(){
+"use strict";
+
+const { getSession, getUserId, api, signOut } = Api;
+const { S } = St;
+const { toast, loading } = Ui;
+const { authScreen } = AuthScr;
+const cust = CustScr, tech = TechScr, admin = AdminScr;
+const { paint, loadProfile, loadSettings, loadCatalog, homeFor, refreshMe, logout } = Core;
+// ---------------- الراوتر ----------------
+const routes = [
+  [/^#\/auth$/, () => authScreen()],
+  [/^#\/c\/home$/, () => cust.home(), 'customer'],
+  [/^#\/c\/new$/, () => cust.newRequest(), 'customer'],
+  [/^#\/c\/req\/([\w-]+)$/, (m) => cust.requestDetail(m[1]), 'customer'],
+  [/^#\/c\/account$/, () => cust.account(), 'customer'],
+  [/^#\/t\/feed$/, () => tech.feed(), 'technician'],
+  [/^#\/t\/req\/([\w-]+)$/, (m) => tech.requestDetail(m[1]), 'technician'],
+  [/^#\/t\/profile$/, () => tech.profile(), 'technician'],
+  [/^#\/t\/wallet$/, () => tech.wallet(), 'technician'],
+  [/^#\/a\/home$/, () => admin.home(), 'admin'],
+  [/^#\/a\/requests$/, () => admin.requests(), 'admin'],
+  [/^#\/a\/techs$/, () => admin.techs(), 'admin'],
+  [/^#\/a\/wallet$/, () => admin.wallet(), 'admin'],
+  [/^#\/a\/manage$/, () => admin.manage(), 'admin'],
+];
+
+let routing = false;
+async function route() {
+  if (routing) return;
+  routing = true;
+  try {
+    const hash = location.hash || '#/auth';
+    if (hash === '#/boot' || hash === '') {
+      if (!getSession()) { location.replace('#/auth'); routing = false; return route(); }
+      await boot();
+      routing = false; return;
+    }
+    if (!getSession()) {
+      if (hash !== '#/auth') { location.replace('#/auth'); }
+      authScreen();
+      routing = false; return;
+    }
+    if (!S.profile) await loadProfile();
+    const wanted = homeFor();
+    const entry = routes.find((r) => r[0].test(hash));
+    if (!entry) { location.replace(wanted); routing = false; return; }
+    const need = entry[2];
+    if (need && S.profile.role !== need) { location.replace(wanted); routing = false; return; }
+    paint(loading());
+    await entry[1](hash.match(entry[0]));
+  } catch (e) {
+    if (e && e.status === 401) { location.replace('#/auth'); }
+    else {
+      paint('<div class="page"><div class="err">' + (e && e.message ? e.message : 'حصلت مشكلة') + '</div>' +
+        '<button class="btn ghost full" onclick="location.reload()">إعادة المحاولة</button></div>');
+    }
+  } finally {
+    routing = false;
+  }
+}
+
+async function boot() {
+  paint(loading());
+  try {
+    await loadProfile();
+    await loadSettings().catch(() => {});
+    location.replace(homeFor());
+  } catch (e) {
+    if (e && e.status === 401) { location.replace('#/auth'); return; }
+    throw e;
+  }
+}
+
+
+
+window.addEventListener('hashchange', route);
+window.addEventListener('DOMContentLoaded', () => {
+  if (!getSession()) { location.hash = '#/auth'; route(); return; }
+  route();
+});
+if (document.readyState !== 'loading') {
+  if (!getSession()) { if (location.hash !== '#/auth') location.hash = '#/auth'; route(); }
+  else route();
+}
+
+return {  };
+})();
+
+</script>
+</body>
+</html>
